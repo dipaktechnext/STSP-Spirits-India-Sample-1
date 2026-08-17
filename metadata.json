@@ -1,0 +1,6 @@
+{
+  "name": "STSP Spirits India",
+  "description": "Premium Indian whisky and spirits brand blending heritage craftsmanship with contemporary luxury.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
